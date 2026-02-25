@@ -1,0 +1,144 @@
+﻿#NAME?,"Sorry, the query is too large to fit into the Excel cell. You will not be able to update your table with the .Stat Populator.",,,,,,,
+"Dataset: Regional Statistics by LGA 2020, 2011-2020",,,,,,,,
+Geography Level,,Local Government Areas (2020),,,,,,
+Local Government Areas (2020),,Blue Mountains (C),,,,,,
+Frequency,,Annual,,,,,,
+Time,,2011,2015,2016,2017,2018,2019,2020
+Data item,,,,,,,,
+INCOME (INCLUDING GOVERNMENT ALLOWANCES),,..,..,..,..,..,..,..
+  Estimates of personal income - year ended 30 June,,..,..,..,..,..,..,..
+    Employee income earners (no.),,..,39508,39915,40191,40522,..,..
+    Employee income earners - median age (years),,..,44,43,43,43,..,..
+    Total employee income ($m),,..,2292.3,2413.5,2469.7,2564.1,..,..
+    Median employee income ($),,..,49242,51018,51958,53506,..,..
+    Mean employee income ($),,..,58021,60466,61450,63277,..,..
+    Employee income as main source of income (%),,..,75.1,75.1,75,75.6,..,..
+    Own unincorporated business income earners (no.),,..,7106,7224,7322,7267,..,..
+    Own unincorporated business income earners - median age (years),,..,49,49,49,50,..,..
+    Total own unincorporated business income ($m),,..,163.5,171,174.4,178.2,..,..
+    Median own unincorporated business income ($),,..,10649,11062,11282,11812,..,..
+    Mean own unincorporated business income ($),,..,23015,23668,23817,24525,..,..
+    Own unincorporated business income as main source of income (%),,..,8.5,8.5,8.4,8.2,..,..
+    Investment income earners (no.),,..,32807,33342,32980,33011,..,..
+    Investment income earners - median age (years),,..,50,50,50,50,..,..
+    Total investment income ($m),,..,190,190.6,193.6,208.3,..,..
+    Median investment income ($),,..,355,301,277,272,..,..
+    Mean investment income ($),,..,5791,5718,5871,6310,..,..
+    Investment income as main source of income (%),,..,13.5,13.5,13.6,13.5,..,..
+    Superannuation and annuity income earners (no.),,..,1787,1743,1684,1512,..,..
+    Superannuation and annuity income earners - median age (years),,..,59,59,60,60,..,..
+    Total superannuation and annuity income ($m),,..,53.5,50.5,51.4,50.4,..,..
+    Median superannuation and annuity income ($),,..,20888,21448,21799,24170,..,..
+    Mean superannuation and annuity income ($),,..,29939,28991,30546,33301,..,..
+    Superannuation and annuity income as main source of income (%),,..,2.2,2.1,2.1,2,..,..
+    Total income earners (excl. Government pensions and allowances) (no.),,..,44301,44952,45662,46244,..,..
+    Total income earners (excl. Government pensions and allowances) - median age (years),,..,47,47,47,47,..,..
+    Total income (excl. Government pensions and allowances) ($m),,..,2557.8,2676.3,2753.2,2859.9,..,..
+    Median total income (excl. Government pensions and allowances) ($),,..,46563,47705,48325,49788,..,..
+    Mean total income (excl. Government pensions and allowances) ($),,..,57737,59537,60296,61843,..,..
+    Total income (excl. Government pensions and allowances) - p80/P20 ratio,,..,5.49,5.57,5.65,5.66,..,..
+    Total income (excl. Government pensions and allowances) - p80/P50 ratio,,..,1.95,1.97,1.96,1.96,..,..
+    Total income (excl. Government pensions and allowances) - p20/P50 ratio,,..,0.36,0.35,0.35,0.35,..,..
+    Total income (excl. Government pensions and allowances) - p10/P50 ratio,,..,0.15,0.14,0.14,0.14,..,..
+    Total income (excl. Government pensions and allowances) - gini coefficient,,..,0.458,0.461,0.462,0.462,..,..
+    Total income (excl. Government pensions and allowances) - income share of top 1% of earners,,..,6.4,6.5,6.4,6.3,..,..
+    Total income (excl. Government pensions and allowances) - income share of top 5% of earners,,..,18.7,18.8,18.8,18.6,..,..
+    Total income (excl. Government pensions and allowances) - income share of top 10% of earners,,..,29.8,29.9,29.9,29.8,..,..
+    Total income (excl. Government pensions and allowances) - lowest Quartile (%),,..,26.5,26,26.1,26.2,..,..
+    Total income (excl. Government pensions and allowances) - second Quartile (%),,..,23.8,24,24,23.8,..,..
+    Total income (excl. Government pensions and allowances) - third Quartile (%),,..,23,22.6,22.6,22.5,..,..
+    Total income (excl. Government pensions and allowances) - highest Quartile (%),,..,26.7,27.4,27.4,27.5,..,..
+  Gross capital gains reported by taxpayers - year ended 30 June,,..,..,..,..,..,..,..
+    Gross capital gains reported by taxpayers - persons (no.),,..,3064,2959,3127,3225,..,..
+    Gross capital gains reported by taxpayers - amount ($m),,..,92.7,102.5,137.4,123.7,..,..
+    Gross capital gains reported by taxpayers  - median ($),,..,4342,3010,3635,3938,..,..
+    Gross capital gains reported by taxpayers - mean ($),,..,30254,34652,43931,38364,..,..
+  Selected Government pensions and allowances - at 30 June,,..,..,..,..,..,..,..
+    Age pension (no.),,..,9888,10136,9794,9594,9697,..
+    Age pension - Department of Veterans' Affairs (no.),,..,6,6,6,5,7,11
+    Service pension -  Department of Veterans' Affairs (no.),,..,422,380,325,298,268,238
+    Income support supplement - Department of Veterans' Affairs (no.),,..,209,193,170,148,135,136
+    Carer payment (no.),,..,625,636,608,627,585,..
+    Carer allowance (no.),,..,..,..,1837,1862,1770,..
+    Disability support pension (no.),,..,2666,2567,2448,2394,2285,..
+    Newstart allowance (no.),,..,2125,1942,1662,1639,1535,..
+    Parenting payment - single (no.),,..,728,678,638,577,567,..
+    Parenting payment - partnered (no.),,..,..,..,166,153,128,..
+    Youth allowance (full time students/apprentices) (no.),,..,624,545,428,374,346,..
+    Youth allowance (other) (no.),,..,266,185,190,171,167,..
+    Family tax benefit A (no.),,..,4647,4482,4176,3865,3587,..
+    Family tax benefit B (no.),,..,4188,3626,3238,3017,2834,..
+    Commonwealth rent assistance (no.),,..,..,..,..,3877,3716,..
+  Experimental household wealth estimates (modelled) - private dwellings,,..,..,..,..,..,..,..
+    Mean household net worth ($),,..,..,1157.9,..,..,..,..
+  Total personal income (weekly) - persons aged 15 years and over  - Census,,..,..,..,..,..,..,..
+    Persons earning $1-$499 per week (%),,..,..,28.2,..,..,..,..
+    Persons earning $500-$999 per week (%),,..,..,23.9,..,..,..,..
+    Persons earning $1000-$1999 per week (%),,..,..,24.1,..,..,..,..
+    Persons earning $2000-$2999 per week (%),,..,..,6.1,..,..,..,..
+    Persons earning $3000 or more per week (%),,..,..,2.5,..,..,..,..
+    Persons earning nil income (%),,..,..,7.6,..,..,..,..
+    Persons with a negative income (%),,..,..,0.3,..,..,..,..
+    Income inadequately described or not stated (%),,..,..,7.2,..,..,..,..
+  Equivalised total household income  - Census,,..,..,..,..,..,..,..
+    Median equivalised total household income (weekly) ($),,789,..,911,..,..,..,..
+Year of arrival of persons born overseas - Census,,..,..,..,..,..,..,..
+  Arrived within 5 years (%),,5.4,..,6.1,..,..,..,..
+  Arrived 5-10 years ago (%),,5.6,..,5.6,..,..,..,..
+  Arrived over 10 years ago (%),,85.5,..,85.3,..,..,..,..
+  Arrival not stated (%),,3.5,..,3,..,..,..,..
+Citizenship status of persons born overseas - Census,,..,..,..,..,..,..,..
+  Australian citizen (%),,71.1,..,70.8,..,..,..,..
+  Not an Australian citizen (%),,27.7,..,27.1,..,..,..,..
+  Citizenship not stated (%),,1.2,..,2.1,..,..,..,..
+Religious affiliation of persons born overseas - Census,,..,..,..,..,..,..,..
+  Buddhism (%),,3.5,..,3.4,..,..,..,..
+  Christianity (%),,57.8,..,50.7,..,..,..,..
+  Hinduism (%),,0.7,..,1.1,..,..,..,..
+  Islam (%),,0.6,..,0.7,..,..,..,..
+  Judaism (%),,0.6,..,0.5,..,..,..,..
+  Other religion (%),,1.2,..,0.9,..,..,..,..
+  Other spiritual beliefs (%),,1.3,..,0.4,..,..,..,..
+"  No religion, secular beliefs (%)",,29.2,..,37,..,..,..,..
+  Religious affiliation - inadequately described or not stated (%),,5.1,..,5.2,..,..,..,..
+English proficiency of persons born overseas - Census,,..,..,..,..,..,..,..
+  Proficient in English (%),,98.2,..,97.8,..,..,..,..
+  Not proficient in English (%),,1.4,..,1.9,..,..,..,..
+  English proficiency not stated (%),,0.4,..,0.3,..,..,..,..
+Level of highest educational attainment of persons born overseas - Census,,..,..,..,..,..,..,..
+  Postgraduate degree level (%),,7.3,..,9.5,..,..,..,..
+  Graduate diploma and graduate certificate level (%),,2.7,..,3.1,..,..,..,..
+  Bachelor degree level (%),,17.4,..,19.1,..,..,..,..
+  Advanced diploma and diploma level (%),,12.5,..,13.2,..,..,..,..
+  Certificate level (%),,15.7,..,14.6,..,..,..,..
+  School education level (%),,33,..,28,..,..,..,..
+  Education not stated (%),,4.7,..,4.9,..,..,..,..
+Occupation of persons born overseas - Census,,..,..,..,..,..,..,..
+  Managers (%),,13.7,..,13.9,..,..,..,..
+  Professionals (%),,32.9,..,32.1,..,..,..,..
+  Technicians and trades workers (%),,12.2,..,11.2,..,..,..,..
+  Community and personal service workers (%),,10,..,11.7,..,..,..,..
+  Clerical and administrative workers (%),,14.4,..,13.3,..,..,..,..
+  Sales workers (%),,5.6,..,5.7,..,..,..,..
+  Machinery operators and drivers (%),,3.7,..,3.5,..,..,..,..
+  Labourers (%),,6.2,..,6.9,..,..,..,..
+  Occupation inadequately described or not stated  (%),,1.3,..,1.6,..,..,..,..
+Labour force status of persons born overseas - Census,,..,..,..,..,..,..,..
+  Employed (no.),,6711,..,6553,..,..,..,..
+  Unemployed (no.),,348,..,328,..,..,..,..
+  In the labour force (no.),,7059,..,6881,..,..,..,..
+  Unemployment rate (%),,4.9,..,4.8,..,..,..,..
+  Participation rate (%),,56.3,..,53.3,..,..,..,..
+  Not in the labour force (%),,40.7,..,44.3,..,..,..,..
+  Labour force status not stated (%),,1.2,..,0.8,..,..,..,..
+  Total overseas born population aged 15 years and over (no.),,12154,..,12532,..,..,..,..
+Total personal income (weekly) of persons born overseas - Census,,..,..,..,..,..,..,..
+  Persons earning $1-$499 per week (%),,..,..,32.1,..,..,..,..
+  Persons earning $500-$999 per week (%),,..,..,24.2,..,..,..,..
+  Persons earning $1000-$1999 per week (%),,..,..,22.9,..,..,..,..
+  Persons earning $2000-$2999 per week (%),,..,..,6.3,..,..,..,..
+  Persons earning $3000 or more per week (%),,..,..,3,..,..,..,..
+  Persons earning nil income (%),,..,..,7.3,..,..,..,..
+  Persons with a negative income (%),,..,..,0.3,..,..,..,..
+  Income inadequately described or not stated (%),,..,..,3.8,..,..,..,..
+Data extracted on 08 Nov 2021 06:13 UTC (GMT) from ABS.Stat © Commonwealth of Australia. Creative Commons Attribution 2.5 Australia (https://creativecommons.org/licenses/by/2.5/au),,,,,,,,
